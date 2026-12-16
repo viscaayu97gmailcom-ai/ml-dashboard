@@ -1,0 +1,7 @@
+[theme.light]
+base = "light"
+primaryColor = "#3f3f46"
+
+[theme.dark]
+base = "dark"
+primaryColor = "#d4d4d8"
