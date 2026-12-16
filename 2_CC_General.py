@@ -128,9 +128,10 @@ numeric_df = df.select_dtypes(include="number")
 fig, ax = plt.subplots(figsize=(12, 8))
 sns.heatmap(
     numeric_df.corr(),
+    annot=True,
+    fmt=".2f",
     cmap="coolwarm",
-    center=0,
-    ax=ax
+    center=0
 )
 st.pyplot(fig)
 plt.close(fig)
