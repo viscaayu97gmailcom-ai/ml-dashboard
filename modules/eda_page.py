@@ -45,17 +45,18 @@ def _render_dataset_eda(filename: str, is_churn: bool, dark: bool):
             height=340,
         )
         render_plot(
-            px.imshow(
-                df[num_cols].corr(),
-                aspect="auto",
-                color_continuous_scale="RdBu_r",
-                zmin=-1,
-                zmax=1,
-                title="Correlation Heatmap",
-            ),
-            dark,
-            height=460,
-        )
+    px.imshow(
+        df[num_cols].corr(),
+        aspect="auto",
+        color_continuous_scale="RdBu_r",
+        zmin=-1,
+        zmax=1,
+        text_auto=".2f",
+        title="Correlation Heatmap",
+    ),
+    dark,
+    height=600,
+)
 
     st.subheader("Cuplikan Data")
     st.dataframe(df.head(50), width="stretch")
