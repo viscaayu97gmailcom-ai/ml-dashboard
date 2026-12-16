@@ -1,0 +1,4 @@
+Skenario,Accuracy
+Skenario 1: Imbalanced,0.8887
+Skenario 2: Balanced,0.890787623066104
+Skenario 3: Balanced + Chi2 (k=18),0.8966244725738397
